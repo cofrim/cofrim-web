@@ -12,8 +12,8 @@ app em <https://cofrim.github.io/cofrim-web/app/>, servidas pelo GitHub Pages.
   versão nova do app.
 - `app/`: a versão web do app (as mesmas telas do Android, com instalação como app no iPhone e no computador).
 
-Os arquivos são publicados pelo fluxo "Publicar" do repositório do código (`cofrim-app`, privado); não edite à mão,
-a próxima publicação substitui.
+O fluxo "Publicar" do `cofrim-app` não publica mais aqui (01/12/2026): os arquivos são mudados direto neste
+repositório, por PR.
 
 ## O que o Cofrim faz
 
