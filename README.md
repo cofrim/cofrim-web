@@ -7,6 +7,9 @@ app em <https://cofrim.github.io/cofrim-web/app/>, servidas pelo GitHub Pages.
 
 - `index.html`: a página do app.
 - `privacidade.html`: a política de privacidade (a que o Google confere na tela de consentimento).
+- `amigos.json`: a lista do Pro de amigo do app da Google Play (cofrim-playstore, js/pro.js), só com códigos SHA-256
+  derivados dos e-mails, gerada por `node scripts/amigos.js <e-mails…>` daquele repositório; mudar a lista não pede
+  versão nova do app.
 - `app/`: a versão web do app (as mesmas telas do Android, com instalação como app no iPhone e no computador).
 
 Os arquivos são publicados pelo fluxo "Publicar" do repositório do código (`cofrim-app`, privado); não edite à mão,
